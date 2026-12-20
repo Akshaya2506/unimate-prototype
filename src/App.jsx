@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import PhoneShell from './components/PhoneShell.jsx';
-import TabBar from './components/TabBar.jsx';
-import SubHeader from './components/SubHeader.jsx';
-import Toast from './components/Toast.jsx';
+import PhoneShell from './component/PhoneShell.jsx';
+import TabBar from './component/TabBar.jsx';
+import SubHeader from './component/SubHeader.jsx';
+import Toast from './component/Toast.jsx';
 import Splash from './screens/Splash.jsx';
 import SignIn from './screens/SignIn.jsx';
 import Dashboard from './screens/Dashboard.jsx';
