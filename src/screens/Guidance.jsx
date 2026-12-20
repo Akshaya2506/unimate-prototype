@@ -1,5 +1,5 @@
-import { Sparkles, CheckCircle, Circle } from '../components/Icons.jsx';
-import Ic from '../components/Ic.jsx';
+import { Sparkles, CheckCircle, Circle } from '../component/Icons.jsx';
+import Ic from '../component/Ic.jsx';
 import { CONTACTS, TIPS } from '../data.js';
 
 export default function Guidance({ checklist, onToggle }) {

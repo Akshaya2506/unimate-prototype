@@ -1,5 +1,5 @@
-import { ChevronLeft } from '../components/Icons.jsx';
-import Ic from '../components/Ic.jsx';
+import { ChevronLeft } from '../component/Icons.jsx';
+import Ic from '../component/Ic.jsx';
 import { FEATURES } from '../data.js';
 
 export default function Features({ onBack, onGo, onToast }) {

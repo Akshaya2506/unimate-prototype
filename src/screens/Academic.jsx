@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Calendar, Clock, Award, CheckCircle } from '../components/Icons.jsx';
+import { Calendar, Clock, Award, CheckCircle } from '../component/Icons.jsx';
 
 const LABEL = { todo: 'Not Started', progress: 'In Progress', done: 'Done' };
 const NEXT = { todo: 'progress', progress: 'done', done: 'todo' };

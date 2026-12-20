@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Lock, Eye, EyeOff, Sparkles, Google, Facebook } from '../components/Icons.jsx';
+import { Mail, Lock, Eye, EyeOff, Sparkles, Google, Facebook } from '../component/Icons.jsx';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

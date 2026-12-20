@@ -1,5 +1,5 @@
-import { Heart, Calendar, MapPin, Users } from '../components/Icons.jsx';
-import Ic from '../components/Ic.jsx';
+import { Heart, Calendar, MapPin, Users } from '../component/Icons.jsx';
+import Ic from '../component/Ic.jsx';
 import { COMMUNITY_STATS, NEXT_UP, EVENTS } from '../data.js';
 
 export default function Community({ joined, onToggle }) {

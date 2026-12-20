@@ -1,5 +1,5 @@
-import { Grid, Zap, Trophy, Flower, CheckCircle, Circle, Clock, Briefcase, Calendar, Target, Book } from '../components/Icons.jsx';
-import Ic from '../components/Ic.jsx';
+import { Grid, Zap, Trophy, Flower, CheckCircle, Circle, Clock, Briefcase, Calendar, Target, Book } from '../component/Icons.jsx';
+import Ic from '../component/Ic.jsx';
 import { USER, WEEK } from '../data.js';
 
 export default function Dashboard({ points, challenges, onToggleChallenge, onGo, onToast }) {

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Sparkles } from '../components/Icons.jsx';
+import { Sparkles } from '../component/Icons.jsx';
 
 export default function Splash({ onDone }) {
   useEffect(() => {
